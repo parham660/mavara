@@ -1,0 +1,42 @@
+body{
+background-image: url("abdolah.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+
+header{
+    background:rgb(46, 43, 43);
+    padding:30px;
+    border-bottom:2px solid rgb(255, 217, 0);
+}
+
+h1{color: gold;
+text-shadow:
+0 0 5px gold(0, 0, 0),
+0 0 10px rgb(255, 230, 0),
+0 0 20px gold,
+0 0 40px gold(0, 0, 0);
+    color:gold;
+    font: size 80px;px;
+}
+
+.hero{
+    padding:100px 20px;
+}
+
+button{
+    background:rgb(238, 255, 0);
+    border:none;
+    padding:15px 30px;
+    font-size:20px;
+    border-radius:10px;
+    cursor:pointer;
+}.insta{
+    width:50px;
+    transition:0.3s;
+}
+
+.insta:hover{
+    transform:scale(1.2);
+}
